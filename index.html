@@ -157,7 +157,7 @@ h1,h2{animation:titleIn .8s cubic-bezier(.16,1,.3,1) both}
 .filters button{transition:all .25s cubic-bezier(.16,1,.3,1)}
 .filters button:hover{transform:translateY(-2px)}
 @media(prefers-reduced-motion:reduce){#petalas{display:none}}
-</style></head><body>
+</style><style>img[src^="img/"],img[src^="assets/"]{opacity:0!important}</style></head><body>
 <div class="top">Entrega no mesmo dia em encomendas até às 14h</div>
 <header><div class="hbar">
 <button class="burger" id="burger" aria-label="Menu">☰</button>
@@ -239,9 +239,23 @@ h1,h2{animation:titleIn .8s cubic-bezier(.16,1,.3,1) both}
 
 <script src="img-1.js"></script><script src="img-2.js"></script><script src="img-3.js"></script><script src="supabase.js"></script>
 <script>
-(function(){function swap(root){if(!root.querySelectorAll)return;root.querySelectorAll('img').forEach(function(i){var s=i.getAttribute('src');if(s&&window.IMG&&IMG[s])i.src=IMG[s];});root.querySelectorAll('video[poster]').forEach(function(v){var s=v.getAttribute('poster');if(s&&window.IMG&&IMG[s])v.poster=IMG[s];});}
-new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1){if(n.tagName==='IMG'){var s=n.getAttribute('src');if(s&&window.IMG&&IMG[s])n.src=IMG[s];}swap(n);}});});}).observe(document.documentElement,{childList:true,subtree:true});
-document.addEventListener('DOMContentLoaded',function(){swap(document);});})();
+(function(){
+  ['IMG','MEDIA'].forEach(function(v){var parts=window[v+'_PARTS'];if(parts){window[v]=window[v]||{};Object.keys(parts).forEach(function(k){window[v][k]=parts[k].join('');});}});
+  function M(){return window.IMG||window.__IMG||(typeof IMG!=='undefined'?IMG:null);}
+  function dataUriToBlob(u){var p=u.split(','),m=p[0].match(/:(.*?);/)[1],b=atob(p[1]),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return new Blob([a],{type:m});}
+  var origFetch=window.fetch.bind(window);
+  window.fetch=function(u,o){var s=String(u&&u.url||u);var key=s.replace(/^\.?\//,'');
+    if(window.MEDIA&&MEDIA[key])return Promise.resolve(new Response(dataUriToBlob(MEDIA[key])));
+    var m=M();if(m&&m[key]&&String(m[key]).startsWith('data:'))return Promise.resolve(new Response(dataUriToBlob(m[key])));
+    return origFetch(u,o);};
+  function sw(el){var m=M();if(!m||!el.getAttribute)return;var s=el.getAttribute('src');
+    if(s&&m[s]&&s!==m[s])el.src=m[s];
+    var p=el.getAttribute('poster');if(p&&m[p])el.poster=m[p];
+    if(el.tagName==='VIDEO'&&s&&window.MEDIA&&MEDIA[s])el.src=MEDIA[s];}
+  function scan(){document.querySelectorAll('img[src],video').forEach(sw);}
+  new MutationObserver(scan).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src','poster']});
+  document.addEventListener('DOMContentLoaded',scan);scan();
+})();
 </script>
 <script>
 const P=[
