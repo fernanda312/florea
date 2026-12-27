@@ -329,11 +329,11 @@ function account(){const users=store.get('users',{}),orders=store.get('orders',[
  const setMode=m=>{mode=m;$('#nameRow').style.display=m==='up'?'grid':'none';$('#authBtn').textContent=m==='up'?'Criar conta':'Entrar';
  $('#tabIn').className='btn'+(m==='in'?'':' ghost');$('#tabUp').className='btn'+(m==='up'?'':' ghost')};
  $('#tabIn').onclick=()=>setMode('in');$('#tabUp').onclick=()=>setMode('up');
- $('#authForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),em=f.get('email').trim().toLowerCase(),pw=f.get('senha');
+ async function pwHash(p){try{var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('sitidy:'+p));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){var h=0;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))>>>0;return 'h'+h}} $('#authForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),em=f.get('email').trim().toLowerCase(),pw=f.get('senha');
   if(mode==='up'){if(users[em])return flash('accmsg','Já existe conta com este e-mail. Entre.',1);
    if(!f.get('nome').trim())return flash('accmsg','Escreva o seu nome.',1);
-   users[em]={nome:f.get('nome').trim(),senha:pw};store.set('users',users)}
-  else if(!users[em]||users[em].senha!==pw)return flash('accmsg','E-mail ou senha incorretos.',1);
+   users[em]={nome:f.get('nome').trim(),senhaHash:await pwHash(pw)};store.set('users',users)}
+  else if(!users[em]||(users[em].senhaHash!==(await pwHash(pw))&&users[em].senha!==pw))return flash('accmsg','E-mail ou senha incorretos.',1); if(users[em].senha){users[em].senhaHash=await pwHash(pw);delete users[em].senha;store.set('users',users)}
   user={email:em,nome:users[em].nome};store.set('session',user);sbAuth(em,pw,mode==='up');accLabel();
   if(pending==='chat'){pending=null;location.hash='contacto'}else if(pending){const id=pending;pending=null;location.hash='encomenda/'+id}else account()};
  }else{const mine=orders.filter(o=>o.email===user.email);
@@ -516,4 +516,4 @@ document.addEventListener('DOMContentLoaded',function(){
  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload='auto';var pr=v.play&&v.play();if(pr&&pr.catch)pr.catch(function(){});}else if(v.pause)v.pause();});},{threshold:.15});vids.forEach(function(v){io.observe(v)});}
  setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight*1.2)el.classList.add('in')});},1600);
 });
-})();</script></body></html>
+})();</script><script src="admin-completo.js?v=20261227g"></script><script>(function(){try{var u=JSON.parse(localStorage.getItem('florea_users')||'{}');var c=false;Object.keys(u).forEach(function(k){if(u[k].senha){delete u[k].senha;c=true}});if(c)localStorage.setItem('florea_users',JSON.stringify(u))}catch(e){}})();</script></body></html>
