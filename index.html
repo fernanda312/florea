@@ -1,0 +1,494 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FLORÉA — Estúdio Floral</title><meta name="description" content="Arranjos florais, ramos e flores para casamentos e eventos, com entrega no mesmo dia.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;font-style:normal}html{scroll-behavior:smooth}body{font-family:Jost,sans-serif;font-weight:300;color:#223028;background:#f8f4ec;font-size:15px;line-height:1.65}
+img{display:block;width:100%;height:100%;object-fit:cover}button{font-family:inherit;cursor:pointer}a{color:inherit;text-decoration:none}
+.top{background:#223028;color:#f3ecdd;text-align:center;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;padding:8px 12px}
+header{position:sticky;top:0;z-index:50;background:rgba(248,244,236,.96);backdrop-filter:blur(8px);border-bottom:1px solid #ddd2bd}
+.hbar{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:14px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:27px;letter-spacing:.34em;font-weight:500;padding-left:.34em}
+.logo small{display:block;font-family:Jost;font-size:8.5px;letter-spacing:.42em;text-align:center;color:#8a7a55;margin-top:-4px}
+nav.desk{display:flex;gap:26px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+nav.desk a{padding:6px 0;border-bottom:1px solid transparent;transition:.3s}nav.desk a:hover{border-color:#b08d57;color:#8a6d3b}
+.hbtns{display:flex;gap:8px;align-items:center}
+.btn{display:inline-block;background:linear-gradient(135deg,#2c4034,#1c2a21);color:#f6efe0;border:1px solid #223028;padding:9px 18px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;border-radius:999px;transition:.3s}
+.btn:hover{background:linear-gradient(135deg,#b08d57,#96733f);border-color:#96733f;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:#223028}.btn.ghost:hover{color:#fff}
+.burger{display:none;background:none;border:1px solid #c9b98f;border-radius:999px;width:38px;height:38px;font-size:16px;color:#223028}
+.mnav{display:none;flex-direction:column;padding:6px 20px 16px;gap:2px}.mnav.open{display:flex}
+.mnav a{padding:10px 2px;border-bottom:1px solid #e7ddc8;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.hero{height:calc(100svh - 96px);min-height:520px;overflow:hidden;background:#e9e0cf}
+.hero img{object-position:center 22%;animation:heroIn 2.2s ease both,heroDrift 16s ease-in-out 2.2s infinite alternate}
+@keyframes heroIn{from{opacity:0;transform:scale(1.05)}to{opacity:1;transform:scale(1)}}
+@keyframes heroDrift{from{transform:scale(1)}to{transform:scale(1.035)}}
+.intro{max-width:760px;margin:auto;text-align:center;padding:64px 22px 10px}
+.eyebrow{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:#96733f}
+h1,h2{font-family:"Cormorant Garamond",serif;font-weight:500;line-height:1.15}
+h1{font-size:clamp(30px,5vw,46px);margin:12px 0}h2{font-size:clamp(26px,4vw,38px);margin:10px 0}
+.rule{width:54px;height:1px;background:#b08d57;margin:18px auto}
+.marquee{overflow:hidden;border-block:1px solid #ddd2bd;margin:52px 0 0;padding:13px 0;background:#fbf8f1}
+.mtrack{display:flex;gap:44px;width:max-content;animation:slide 30s linear infinite;font-family:"Cormorant Garamond",serif;font-size:19px;letter-spacing:.14em;text-transform:uppercase;color:#5c6b5f;white-space:nowrap}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{max-width:1240px;margin:auto;padding:66px 20px 8px}
+.shead{text-align:center;max-width:640px;margin:0 auto 30px}
+.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.filters button{background:transparent;border:1px solid #c9b98f;color:#4a584c;padding:7px 16px;border-radius:999px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;transition:.3s}
+.filters button.on,.filters button:hover{background:#223028;color:#f6efe0;border-color:#223028}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 22px}
+.card{cursor:pointer;animation:fadeUp .7s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:#efe8d8}
+.card img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.card:hover img{transform:scale(1.045)}
+.card h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:19px;margin-top:13px;text-align:center}
+.card p{text-align:center;color:#7c6a45;font-size:13.5px;letter-spacing:.06em}
+.card .cat{text-align:center;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:#9aa294}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;background:#223028;color:#efe7d5;margin-top:70px}
+.split .ph{min-height:460px;overflow:hidden}.split .ph img{transition:transform 1s}.split:hover .ph img{transform:scale(1.03)}
+.split .tx{padding:56px clamp(24px,5vw,64px);display:flex;flex-direction:column;justify-content:center}
+.split .btn{align-self:flex-start;background:transparent;border-color:#c9b98f;color:#f3ecdd;margin-top:20px}
+.split .btn:hover{background:#b08d57}
+.split.light{background:#f1ead9;color:#223028}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:#fbf8f1;padding:30px 26px;text-align:center;transition:.35s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(34,48,40,.10)}
+.svc h3{font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:500;margin-bottom:8px}
+.svc .n{font-size:10px;letter-spacing:.3em;color:#96733f}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:center}
+.steps div{padding:10px 18px}.steps b{font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:500;color:#b08d57;display:block}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.info .ph{aspect-ratio:4/3;overflow:hidden}
+footer{background:#1c2a21;color:#d9d0ba;margin-top:80px;padding:56px 20px 30px}
+.fgrid{max-width:1240px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:34px}
+footer h4{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#c9b98f;margin-bottom:14px;font-weight:400}
+footer a{display:block;padding:4px 0;font-size:13.5px}footer a:hover{color:#fff}
+.flogo{font-family:"Cormorant Garamond",serif;font-size:26px;letter-spacing:.34em;color:#f6efe0}
+.fbot{max-width:1240px;margin:38px auto 0;border-top:1px solid #35463a;padding-top:18px;font-size:12px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}.reveal.in{opacity:1;transform:none}
+.view{display:none}.view.on{display:block;animation:fadeUp .55s ease both}
+.wrap{max-width:1060px;margin:auto;padding:44px 20px 20px}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.detail .ph{aspect-ratio:4/5;overflow:hidden;background:#efe8d8}
+.price{font-size:21px;color:#8a6d3b;letter-spacing:.04em;margin:8px 0 16px}
+.spec{border-top:1px solid #ddd2bd;margin-top:20px}.spec div{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid #e7ddc8;font-size:13.5px}
+.spec span:first-child{letter-spacing:.14em;text-transform:uppercase;font-size:10.5px;color:#8a7a55;padding-top:3px}
+form{display:grid;gap:13px}label{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#6d7a6e;display:grid;gap:6px}
+input,select,textarea{font-family:inherit;font-size:15px;padding:11px 13px;border:1px solid #cfc2a4;background:#fffdf8;border-radius:3px;color:#223028;width:100%}
+input:focus,select:focus,textarea:focus{outline:1px solid #b08d57}
+.panel{background:#fbf8f1;padding:34px clamp(20px,4vw,42px);max-width:560px;margin:auto}
+.panel.wide{max-width:860px}
+.msg{padding:12px 15px;background:#eef2e8;border-left:3px solid #7d9b6a;font-size:13.5px;display:none}
+.msg.err{background:#f7ece7;border-color:#b06a57}
+.panel{overflow-x:auto}table{min-width:540px;width:100%;border-collapse:collapse;font-size:13.5px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e7ddc8;vertical-align:top}
+th{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#8a7a55;font-weight:400}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pay label{border:1px solid #cfc2a4;padding:13px;text-align:center;cursor:pointer;border-radius:3px;background:#fffdf8;font-size:13px;letter-spacing:.08em}
+.pay input{display:none}.pay label:has(input:checked){background:#223028;color:#f6efe0;border-color:#223028}
+@media(max-width:900px){nav.desk{display:none}.burger{display:block}.grid{grid-template-columns:repeat(2,1fr);gap:26px 14px}
+.split,.detail,.info{grid-template-columns:1fr}.services,.steps{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr 1fr}
+.split .ph{min-height:320px}.hero{height:calc(100svh - 92px)}.logo{font-size:22px}.hbar{padding:10px 14px}
+.hbtns .btn{padding:8px 13px}.hbtns .ghost{display:none}.logo{letter-spacing:.22em;padding-left:.22em}.card h3{font-size:17px}section{padding-top:50px}}
+
+/* movimento e transições (acrescentado, sem mudar organização) */
+html{scroll-padding-top:84px}
+header{transition:box-shadow .45s ease,background .45s ease}
+header.scrolled{box-shadow:0 10px 34px rgba(34,48,40,.13)}
+.hero img{will-change:transform}
+.intro>*{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) both}
+.intro>*:nth-child(2){animation-delay:.12s}.intro>*:nth-child(3){animation-delay:.24s}
+.intro>*:nth-child(4){animation-delay:.36s}.intro>*:nth-child(5){animation-delay:.48s}
+.rule{transform-origin:center;animation:ruleGrow 1.1s .3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes ruleGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.mtrack{animation-duration:24s}
+.card{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover{transform:translateY(-6px)}
+.card .ph{transition:box-shadow .5s ease}
+.card:hover .ph{box-shadow:0 20px 40px rgba(34,48,40,.18)}
+.card img{transition:transform 1s cubic-bezier(.2,.7,.2,1),opacity .6s ease}
+.btn{transition:all .35s cubic-bezier(.2,.7,.2,1)}
+.btn:active{transform:scale(.96)}
+.filters button{transition:all .35s ease}
+.filters button:active{transform:scale(.95)}
+.split .ph,.info .ph{position:relative}
+.split .ph video,.info .ph video{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .9s ease}
+.split .ph video.playing,.info .ph video.playing{opacity:1}
+.split .ph img.poster,.info .ph img.poster{position:absolute;inset:0;transition:opacity .9s ease}
+.split .ph.video-on img.poster,.info .ph.video-on img.poster{opacity:0}
+.info .ph img.pan{animation:panSlow 14s ease-in-out infinite alternate}
+@keyframes panSlow{from{transform:scale(1.02) translateX(-.6%)}to{transform:scale(1.02) translateX(.6%)}}
+.svc{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+.steps>div{transition:transform .45s ease}.steps>div:hover{transform:translateY(-4px)}
+.steps b{animation:fadeUp .8s ease both}
+.reveal{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.view.on{animation:viewIn .6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes viewIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.detail .ph img{animation:fadeUp .8s ease both}
+footer a{transition:color .3s ease,padding-left .3s ease}
+footer a:hover{padding-left:5px}
+.mnav{transition:opacity .35s ease,transform .35s ease}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* pétalas + transições rápidas e impressionantes (só movimento) */
+#petalas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90}
+.reveal{opacity:0;transform:translateY(34px) scale(.985);filter:blur(3px);transition:opacity .65s cubic-bezier(.16,1,.3,1),transform .65s cubic-bezier(.16,1,.3,1),filter .65s ease}
+.reveal.in{opacity:1;transform:none;filter:none}
+.shead .eyebrow,.intro .eyebrow{animation:eyebrowIn .7s cubic-bezier(.16,1,.3,1) both}
+@keyframes eyebrowIn{from{opacity:0;letter-spacing:.6em}to{opacity:1}}
+h1,h2{animation:titleIn .8s cubic-bezier(.16,1,.3,1) both}
+@keyframes titleIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.card{animation:cardIn .55s cubic-bezier(.16,1,.3,1) both;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+@keyframes cardIn{from{opacity:0;transform:translateY(26px) scale(.97)}to{opacity:1;transform:none}}
+.card:hover{transform:translateY(-8px)}
+.card .ph{clip-path:inset(0 round 2px);transition:box-shadow .35s ease}
+.card img{transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.card:hover img{transform:scale(1.06)}
+.split .ph,.info .ph,.detail .ph{overflow:hidden}
+.split .ph img.poster,.info .ph img{transition:transform 1.1s cubic-bezier(.16,1,.3,1),opacity .7s ease}
+.mtrack{animation-duration:16s}
+.btn{position:relative;overflow:hidden;transition:all .3s cubic-bezier(.16,1,.3,1)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,248,230,.45) 50%,transparent 65%);transform:translateX(-120%);transition:transform .55s ease;pointer-events:none}
+.btn:hover::after,.btn:active::after{transform:translateX(120%)}
+.svc{transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s ease}
+.svc:hover{transform:translateY(-7px) scale(1.012)}
+.view.on{animation:viewFast .45s cubic-bezier(.16,1,.3,1) both}
+@keyframes viewFast{from{opacity:0;transform:translateY(16px) scale(.995)}to{opacity:1;transform:none}}
+.hero img{animation:heroIn 1.4s cubic-bezier(.16,1,.3,1) both,heroDrift 13s ease-in-out 1.4s infinite alternate}
+.filters button{transition:all .25s cubic-bezier(.16,1,.3,1)}
+.filters button:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){#petalas{display:none}}
+</style></head><body>
+<div class="top">Entrega no mesmo dia em encomendas até às 14h</div>
+<header><div class="hbar">
+<button class="burger" id="burger" aria-label="Menu">☰</button>
+<nav class="desk"><a href="#loja">Flores</a><a href="#ocasioes">Ocasiões</a><a href="#casamentos">Casamentos</a><a href="#sobre">Sobre</a></nav>
+<a class="logo" href="#inicio">FLORÉA<small>ESTÚDIO FLORAL</small></a>
+<div class="hbtns"><a class="btn ghost" href="#contacto">Contacto</a><button class="btn" id="accBtn">Entrar</button></div>
+</div>
+<nav class="mnav" id="mnav"><a href="#loja">Flores e arranjos</a><a href="#ocasioes">Ocasiões</a><a href="#casamentos">Casamentos e eventos</a><a href="#estudio">O estúdio</a><a href="#sobre">Sobre</a><a href="#contacto">Contacto</a><a href="#conta">A minha conta</a></nav>
+</header>
+
+<main id="view-home" class="view on">
+<div class="hero" id="inicio"><img src="img/hero.webp" alt="Noiva com ramo de flores coloridas"></div>
+<div class="intro reveal"><div class="eyebrow">Flores frescas todos os dias</div>
+<h1>Arranjos feitos à mão, entregues com cuidado</h1><div class="rule"></div>
+<p>Preparamos ramos e arranjos para aniversários, casamentos, empresas e para a casa. Escolha na loja, escreva a sua mensagem e nós tratamos da entrega.</p>
+<p style="margin-top:22px"><a class="btn" href="#loja">Ver flores</a></p></div>
+
+<div class="marquee" aria-hidden="true"><div class="mtrack" id="mtrack"></div></div>
+
+<section id="loja"><div class="shead reveal"><div class="eyebrow">A loja</div><h2>Flores e arranjos</h2>
+<p>Clique num arranjo para ver os detalhes e encomendar.</p></div>
+<div class="filters" id="filters"></div><div class="grid" id="grid"></div></section>
+
+<div class="split reveal" id="estudio"><div class="ph"><img class="poster" src="img/estudio.webp" alt="Florista a preparar um arranjo no estúdio"><video src="https://videos.pexels.com/video-files/6685173/6685173-sd_960_540_30fps.mp4" poster="img/estudio.webp" autoplay muted loop playsinline preload="auto" aria-label="Florista a preparar um arranjo no estúdio"></video></div>
+<div class="tx"><div class="eyebrow" style="color:#c9b98f">O estúdio</div><h2>Onde cada arranjo nasce</h2>
+<p>No nosso estúdio, cada ramo é montado no dia da entrega. Trabalhamos com flores da estação e ajustamos cores e tamanho ao que pedir.</p>
+<p style="margin-top:12px">Visitas com marcação, de segunda a sábado, das 8h às 17h.</p>
+<a class="btn" href="#contacto">Marcar visita</a></div></div>
+
+<section id="ocasioes"><div class="shead reveal"><div class="eyebrow">Ocasiões</div><h2>Para cada momento</h2></div>
+<div class="services" id="occasions"></div></section>
+
+<div class="split light reveal" id="casamentos"><div class="tx"><div class="eyebrow">Casamentos e eventos</div>
+<h2>Flores para o seu dia</h2><p>Ramo da noiva, centros de mesa e decoração completa da cerimónia e da festa. Fazemos uma reunião inicial sem custo e apresentamos proposta com preços fechados.</p>
+<a class="btn ghost" href="#contacto" style="align-self:flex-start;margin-top:20px">Pedir proposta</a></div>
+<div class="ph"><img class="poster" src="img/noiva.webp" alt="Noiva com ramo em tons de rosa"><video src="https://videos.pexels.com/video-files/6911313/6911313-sd_540_960_24fps.mp4" poster="img/noiva.webp" autoplay muted loop playsinline preload="auto" aria-label="Noiva com ramo em tons de rosa"></video></div></div>
+
+<section><div class="shead reveal"><div class="eyebrow">Como funciona</div><h2>Encomendar é simples</h2></div>
+<div class="steps reveal"><div><b>1</b><p>Escolha o arranjo e a data de entrega.</p></div>
+<div><b>2</b><p>Entre na sua conta e confirme a encomenda.</p></div>
+<div><b>3</b><p>Entregamos com o seu cartão de mensagem.</p></div></div></section>
+
+<section id="sobre"><div class="info reveal"><div class="ph"><img class="pan" src="img/sobre.webp" alt="Florista a trabalhar na loja" loading="lazy"></div>
+<div><div class="eyebrow">Sobre</div><h2>Uma florista de bairro, com trabalho de estúdio</h2>
+<p>Somos uma equipa pequena de floristas. Compramos flores frescas várias vezes por semana, montamos tudo à mão e entregamos nós mesmos, para o arranjo chegar como saiu da loja.</p>
+<p style="margin-top:12px">Também fazemos assinaturas semanais para casas, escritórios, hotéis e restaurantes.</p>
+<p style="margin-top:20px"><a class="btn ghost" href="#contacto">Falar connosco</a></p></div></div></section>
+
+<section><div class="info reveal"><div><div class="eyebrow">Eventos e empresas</div><h2>Mesas e espaços com flores</h2>
+<p>Centros de mesa, entradas e arranjos para eventos privados e de empresa, montados no local no dia.</p>
+<p style="margin-top:20px"><a class="btn" href="#contacto">Pedir orçamento</a></p></div>
+<div class="ph"><img class="poster" src="img/mesa.webp" alt="Mesa de evento com arranjos florais e velas"><video src="https://videos.pexels.com/video-files/5404700/5404700-sd_960_540_25fps.mp4" poster="img/mesa.webp" autoplay muted loop playsinline preload="auto" aria-label="Mesa de evento com arranjos florais e velas"></video></div></div></section>
+</main>
+
+<main id="view-produto" class="view"><div class="wrap" id="detail"></div></main>
+
+<main id="view-conta" class="view"><div class="wrap" id="account"></div></main>
+
+<main id="view-encomenda" class="view"><div class="wrap" id="checkout"></div></main>
+
+<main id="view-contacto" class="view"><div class="wrap"><div class="shead"><div class="eyebrow">Contacto</div><h2>Fale connosco</h2>
+<p>Av. Julius Nyerere 1234, Maputo<br>Segunda a sábado, 8h–17h · Domingo fechado</p></div>
+<div class="panel"><div class="msg" id="cmsg"></div><form id="cform" style="margin-top:14px">
+<label>Nome<input name="nome" required></label><label>E-mail<input name="email" type="email" required></label>
+<label>Assunto<select name="assunto"><option>Encomenda</option><option>Casamento ou evento</option><option>Assinatura semanal</option><option>Outro</option></select></label>
+<label>Mensagem<textarea name="texto" rows="4" required></textarea></label>
+<button class="btn">Enviar mensagem</button></form></div></div></main>
+
+<main id="view-admin" class="view"><div class="wrap" id="admin"></div></main>
+
+<main id="view-legal" class="view"><div class="wrap"><div class="panel wide" id="legal"></div></div></main>
+
+<footer><div class="fgrid">
+<div><div class="flogo">FLORÉA</div><p style="margin-top:12px;font-size:13.5px">Estúdio floral. Arranjos, ramos e flores para casamentos e eventos, com entrega no mesmo dia.</p></div>
+<div><h4>Loja</h4><a href="#loja">Flores e arranjos</a><a href="#ocasioes">Ocasiões</a><a href="#casamentos">Casamentos</a><a href="#estudio">O estúdio</a></div>
+<div><h4>Ajuda</h4><a href="#contacto">Contacto</a><a href="#conta">A minha conta</a><a href="#privacidade">Privacidade</a><a href="#termos">Termos</a></div>
+<div><h4>Visite-nos</h4><p style="font-size:13.5px">Av. Julius Nyerere 1234<br>Maputo<br>Seg–Sáb, 8h–17h</p></div>
+</div><div class="fbot"><span>© 2026 FLORÉA — Estúdio Floral</span><span>Entregas em Maputo e Matola</span></div></footer>
+
+<script src="img-1.js"></script><script src="img-2.js"></script><script src="img-3.js"></script><script src="supabase.js"></script>
+<script>
+(function(){function swap(root){if(!root.querySelectorAll)return;root.querySelectorAll('img').forEach(function(i){var s=i.getAttribute('src');if(s&&window.IMG&&IMG[s])i.src=IMG[s];});root.querySelectorAll('video[poster]').forEach(function(v){var s=v.getAttribute('poster');if(s&&window.IMG&&IMG[s])v.poster=IMG[s];});}
+new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1){if(n.tagName==='IMG'){var s=n.getAttribute('src');if(s&&window.IMG&&IMG[s])n.src=IMG[s];}swap(n);}});});}).observe(document.documentElement,{childList:true,subtree:true});
+document.addEventListener('DOMContentLoaded',function(){swap(document);});})();
+</script>
+<script>
+const P=[
+{id:'branco-verde',n:'Arranjo Branco e Verde',c:'Brancos',p:2850,img:'p-branco-verde',d:'Rosas e flores brancas com folhagem verde, em vaso de cerâmica. Bom para casa, escritório e ofertas formais.',f:'Rosas brancas e flores da estação',t:'Cerca de 45 cm de altura'},
+{id:'peonias',n:'Peónias Brancas',c:'Brancos',p:3400,img:'p-peonias',d:'Peónias brancas em vaso de cerâmica clara. Arranjo cheio, de presença calma.',f:'Peónias brancas',t:'Cerca de 40 cm de altura'},
+{id:'branco-luxo',n:'Centro Branco de Festa',c:'Casamento',p:4200,img:'p-branco-luxo',d:'Centro de mesa grande em tons de branco, para casamentos e festas. Preço por mesa.',f:'Rosas e flores brancas da estação',t:'Cerca de 50 cm de largura'},
+{id:'rosas-vermelhas',n:'Ramo de Rosas Vermelhas',c:'Rosas',p:2400,img:'p-rosas-vermelhas',d:'Ramo grande de rosas vermelhas embrulhado em papel, com laço.',f:'Rosas vermelhas',t:'30 hastes'},
+{id:'20-rosas',n:'20 Rosas Vermelhas',c:'Rosas',p:1700,img:'p-20-rosas',d:'Vinte rosas vermelhas frescas, embrulhadas e prontas a oferecer.',f:'Rosas vermelhas',t:'20 hastes'},
+{id:'orquidea',n:'Orquídea em Vaso',c:'Plantas',p:3800,img:'p-orquidea',d:'Orquídea branca plantada em vaso decorativo. Dura várias semanas com pouca água.',f:'Orquídea phalaenopsis branca',t:'Vaso incluído'},
+{id:'rosas-rosa',n:'Rosas Cor-de-Rosa',c:'Rosas',p:1950,img:'p-rosas-rosa',d:'Ramo de rosas cor-de-rosa com laço, para aniversários e agradecimentos.',f:'Rosas cor-de-rosa',t:'24 hastes'},
+{id:'rosas-claras',n:'Rosas Claras em Vaso',c:'Rosas',p:2250,img:'p-rosas-claras',d:'Rosas em rosa claro já arranjadas em vaso de vidro, prontas a pôr na mesa.',f:'Rosas rosa claro',t:'Vaso de vidro incluído'},
+{id:'girassois',n:'Ramo de Girassóis',c:'Mistos',p:1450,img:'p-girassois',d:'Girassóis com folhagem de eucalipto, embrulhados em papel kraft.',f:'Girassóis e eucalipto',t:'7 girassóis'},
+{id:'lirios',n:'Lírios Brancos em Vaso',c:'Brancos',p:2100,img:'p-lirios',d:'Lírios brancos em vaso de vidro alto. Perfume leve e boa duração.',f:'Lírios brancos',t:'Vaso de vidro incluído'},
+{id:'lirios-centro',n:'Centro de Lírios',c:'Casamento',p:2600,img:'p-lirios-centro',d:'Centro baixo de lírios brancos para mesas de festa e cerimónias.',f:'Lírios brancos e folhagem',t:'Cerca de 45 cm de largura'},
+{id:'hortensias',n:'Hortênsias Azuis e Brancas',c:'Mistos',p:2300,img:'p-hortensias',d:'Hortênsias azuis e brancas em vaso de vidro.',f:'Hortênsias',t:'Vaso de vidro incluído'},
+{id:'hortensia-azul',n:'Hortênsia Azul',c:'Mistos',p:1850,img:'p-hortensia-azul',d:'Arranjo compacto de hortênsias azuis em base verde.',f:'Hortênsias azuis',t:'Cerca de 30 cm de altura'},
+{id:'misto-cor',n:'Ramo Misto Colorido',c:'Mistos',p:1650,img:'p-misto-cor',d:'Flores variadas da estação em cores vivas, embrulhadas em papel.',f:'Flores da estação',t:'Ramo médio'},
+{id:'misto-pastel',n:'Ramo Tons Pastel',c:'Mistos',p:1550,img:'p-misto-pastel',d:'Ramo em tons suaves de rosa, lilás e branco.',f:'Flores da estação',t:'Ramo médio'},
+{id:'jardim',n:'Ramo de Jardim',c:'Mistos',p:1750,img:'p-jardim',d:'Ramo solto, estilo jardim, com flores da estação e folhagem.',f:'Flores da estação',t:'Ramo grande'},
+{id:'misto-pequeno',n:'Ramo Pequeno do Dia',c:'Mistos',p:950,img:'p-misto-pequeno',d:'Ramo pequeno com as flores mais frescas do dia. Bom para oferecer sem ocasião.',f:'Flores da estação',t:'Ramo pequeno'},
+{id:'misto-lirios',n:'Misto com Lírios',c:'Mistos',p:1900,img:'p-misto-lirios',d:'Lírios e flores coloridas da estação, embrulhados em papel branco.',f:'Lírios e flores da estação',t:'Ramo grande'}];
+const OCC=[['Aniversário','Ramos coloridos e alegres, com cartão de mensagem incluído.','Mistos'],
+['Amor e romance','Rosas vermelhas e cor-de-rosa, entregues no mesmo dia.','Rosas'],
+['Casamento','Ramo da noiva, centros de mesa e decoração completa.','Casamento'],
+['Agradecimento','Arranjos claros e simples para dizer obrigado.','Brancos'],
+['Casa e escritório','Arranjos e plantas para entradas, salas e receções.','Plantas'],
+['Condolências','Arranjos brancos, discretos, entregues com cuidado.','Brancos']];
+const $=s=>document.querySelector(s), money=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' MT';
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('florea_'+k))??d}catch(e){return d}},set(k,v){localStorage.setItem('florea_'+k,JSON.stringify(v))}};
+let user=store.get('session',null), filter='Todos', pending=null;
+$('#mtrack').innerHTML=(OCC.map(o=>`<span>${o[0]}</span><span>·</span>`).join('')).repeat(2);
+const cats=['Todos',...new Set(P.map(p=>p.c))];
+function renderFilters(){$('#filters').innerHTML=cats.map(c=>`<button class="${c===filter?'on':''}" onclick="setFilter('${c}')">${c}</button>`).join('')}
+function setFilter(c){filter=c;renderFilters();renderGrid()}
+function renderGrid(){const off=store.get('off',[]);
+ $('#grid').innerHTML=P.filter(p=>filter==='Todos'||p.c===filter).map((p,i)=>`
+ <article class="card" style="animation-delay:${i*60}ms" onclick="location.hash='produto/${p.id}'">
+ <div class="ph"><img src="img/${p.img}.webp" alt="${p.n}" loading="lazy"></div>
+ <div class="cat" style="margin-top:12px">${p.c}</div><h3>${p.n}</h3>
+ <p>${off.includes(p.id)?'Esgotado hoje':money(p.p)}</p></article>`).join('')||'<p>Sem arranjos nesta categoria hoje.</p>'}
+$('#occasions').innerHTML=OCC.map((o,i)=>`<div class="svc reveal"><div class="n">0${i+1}</div><h3>${o[0]}</h3><p>${o[1]}</p>
+<p style="margin-top:14px"><button class="btn ghost" onclick="setFilter('${o[2]}');document.getElementById('loja').scrollIntoView({behavior:'smooth'})">Ver opções</button></p></div>`).join('');
+function accLabel(){$('#accBtn').textContent=user?('Olá, '+user.nome.split(' ')[0]):'Entrar'}
+$('#accBtn').onclick=()=>location.hash='conta';
+$('#burger').onclick=()=>$('#mnav').classList.toggle('open');
+document.querySelectorAll('#mnav a').forEach(a=>a.onclick=()=>$('#mnav').classList.remove('open'));
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));$('#view-'+id).classList.add('on');window.scrollTo({top:0});observe()}
+function detail(id){const p=P.find(x=>x.id===id);if(!p)return show('home');const off=store.get('off',[]).includes(p.id);
+ $('#detail').innerHTML=`<p style="margin-bottom:20px"><a href="#loja">← Voltar às flores</a></p>
+ <div class="detail"><div class="ph"><img src="img/${p.img}.webp" alt="${p.n}"></div>
+ <div><div class="eyebrow">${p.c}</div><h2>${p.n}</h2><div class="price">${money(p.p)}</div><p>${p.d}</p>
+ <div class="spec"><div><span>Flores</span><span>${p.f}</span></div><div><span>Tamanho</span><span>${p.t}</span></div>
+ <div><span>Entrega</span><span>Mesmo dia até às 14h · Maputo e Matola</span></div>
+ <div><span>Cartão</span><span>Mensagem incluída</span></div>
+ <div><span>Pagamento</span><span>M-Pesa ou e-Mola na confirmação</span></div></div>
+ <p style="margin-top:24px">${off?'<button class="btn" disabled style="opacity:.5">Esgotado hoje</button>':`<button class="btn" onclick="order('${p.id}')">Encomendar</button>`}
+ <a class="btn ghost" href="#contacto">Perguntar</a></p>
+ <p style="margin-top:14px;font-size:13px;color:#7c8577">As flores são naturais: cores e abertura podem variar um pouco da fotografia.</p>
+ </div></div>`;show('produto')}
+function order(id){pending=id;if(!user){location.hash='conta';setTimeout(()=>flash('accmsg','Entre ou crie conta para concluir a encomenda.'),50)}else location.hash='encomenda/'+id}
+function flash(id,t,err){const m=document.getElementById(id);if(m){m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block'}}
+function account(){const users=store.get('users',{}),orders=store.get('orders',[]);
+ if(!user){$('#account').innerHTML=`<div class="shead"><div class="eyebrow">Conta</div><h2>Entrar ou criar conta</h2>
+ <p>Precisa de conta para encomendar e acompanhar as entregas.</p></div>
+ <div class="panel"><div class="msg" id="accmsg"></div>
+ <div class="tabs" style="margin-top:14px"><button class="btn" id="tabIn">Entrar</button><button class="btn ghost" id="tabUp">Criar conta</button></div>
+ <form id="authForm"><label id="nameRow" style="display:none">Nome<input name="nome"></label>
+ <label>E-mail<input name="email" type="email" required></label>
+ <label>Senha<input name="senha" type="password" required minlength="6"></label>
+ <button class="btn" id="authBtn">Entrar</button></form></div>`;let mode='in';
+ const setMode=m=>{mode=m;$('#nameRow').style.display=m==='up'?'grid':'none';$('#authBtn').textContent=m==='up'?'Criar conta':'Entrar';
+ $('#tabIn').className='btn'+(m==='in'?'':' ghost');$('#tabUp').className='btn'+(m==='up'?'':' ghost')};
+ $('#tabIn').onclick=()=>setMode('in');$('#tabUp').onclick=()=>setMode('up');
+ $('#authForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),em=f.get('email').trim().toLowerCase(),pw=f.get('senha');
+  if(mode==='up'){if(users[em])return flash('accmsg','Já existe conta com este e-mail. Entre.',1);
+   if(!f.get('nome').trim())return flash('accmsg','Escreva o seu nome.',1);
+   users[em]={nome:f.get('nome').trim(),senha:pw};store.set('users',users)}
+  else if(!users[em]||users[em].senha!==pw)return flash('accmsg','E-mail ou senha incorretos.',1);
+  user={email:em,nome:users[em].nome};store.set('session',user);sbAuth(em,pw,mode==='up');accLabel();
+  if(pending==='chat'){pending=null;location.hash='contacto'}else if(pending){const id=pending;pending=null;location.hash='encomenda/'+id}else account()};
+ }else{const mine=orders.filter(o=>o.email===user.email);
+  $('#account').innerHTML=`<div class="shead"><div class="eyebrow">A minha conta</div><h2>Olá, ${user.nome}</h2><p>${user.email}</p></div>
+  <div class="panel wide"><h3 style="font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:500;margin-bottom:14px">As minhas encomendas</h3>
+  ${mine.length?`<table><tr><th>Arranjo</th><th>Entrega</th><th>Total</th><th>Estado</th></tr>${mine.map(o=>`<tr><td>${o.produto}</td><td>${o.data}<br>${o.endereco}</td><td>${money(o.total)}</td><td>${o.estado}</td></tr>`).join('')}</table>`:'<p>Ainda não tem encomendas.</p>'}
+  <p style="margin-top:24px"><a class="btn" href="#loja">Ver flores</a> <button class="btn ghost" onclick="logout()">Sair</button></p></div>`}
+ show('conta')}
+function logout(){user=null;store.set('session',null);accLabel();account()}
+function checkout(id){if(!user){pending=id;location.hash='conta';return}const p=P.find(x=>x.id===id);if(!p)return show('home');
+ const today=new Date().toISOString().slice(0,10);
+ $('#checkout').innerHTML=`<div class="shead"><div class="eyebrow">Encomenda</div><h2>${p.n}</h2><p>${money(p.p)} · entrega incluída em Maputo</p></div>
+ <div class="panel"><div class="msg" id="omsg"></div><form id="oform" style="margin-top:14px">
+ <label>Nome de quem recebe<input name="recebe" required></label>
+ <label>Endereço de entrega<input name="endereco" required placeholder="Bairro, rua e número"></label>
+ <label>Data de entrega<input name="data" type="date" min="${today}" value="${today}" required></label>
+ <label>Mensagem no cartão<textarea name="cartao" rows="3" placeholder="Escreva a sua mensagem"></textarea></label>
+ <label>Pagamento</label><div class="pay"><label><input type="radio" name="pay" value="M-Pesa" checked>M-Pesa</label>
+ <label><input type="radio" name="pay" value="e-Mola">e-Mola</label></div>
+ <label>Número para pagamento<input name="numero" inputmode="tel" required placeholder="84 / 85 / 86 / 87 …"></label>
+ <button class="btn">Confirmar encomenda · ${money(p.p)}</button></form></div>`;show('encomenda');
+ $('#oform').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+  if(!/^(84|85|86|87)\d{7}$/.test(f.get('numero').replace(/\s/g,'')))return flash('omsg','Escreva um número válido de 9 dígitos.',1);
+  const orders=store.get('orders',[]);orders.push({id:Date.now(),email:user.email,produto:p.n,total:p.p,
+   recebe:f.get('recebe'),endereco:f.get('endereco'),data:f.get('data'),cartao:f.get('cartao'),
+   pagamento:f.get('pay'),numero:f.get('numero'),estado:'Recebida — a confirmar pagamento'});
+  store.set('orders',orders);sbOrder([{produto:p.n,qtd:1,preco:p.p}],user.nome||'',f.get('numero'),user.email,p.p,f.get('pay'),'Recebe: '+f.get('recebe')+' · data '+f.get('data')+(f.get('cartao')?' · cartão: '+f.get('cartao'):''),f.get('endereco'));
+  $('#checkout').innerHTML=`<div class="panel" style="text-align:center"><div class="eyebrow">Obrigado</div>
+  <h2>Encomenda recebida</h2><p>Vamos enviar o pedido de pagamento ${f.get('pay')} para o número indicado. Depois da confirmação, preparamos o arranjo para entrega em ${f.get('data')}.</p>
+  <p style="margin-top:22px"><a class="btn" href="#conta">Ver as minhas encomendas</a></p></div>`;window.scrollTo(0,0)}}
+function admin(){const ok=sessionStorage.getItem('florea_admin')==='1'&&sbLogado()&&localStorage.florea_email===ADMIN_EMAIL;
+ if(!ok){$('#admin').innerHTML=`<div class="shead"><div class="eyebrow">Área da proprietária</div><h2>Entrar</h2></div>
+ <div class="panel"><div class="msg" id="amsg"></div><form id="aform" style="margin-top:14px">
+ <label>E-mail da proprietária<input name="email" type="email" required></label>
+ <label>Senha<input name="senha" type="password" required minlength="6"></label>
+ <button class="btn">Entrar</button></form></div>`;show('admin');
+ $('#aform').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),em=f.get('email').trim().toLowerCase();
+  if(em!==ADMIN_EMAIL)return flash('amsg','Acesso negado.',1);
+  if(await sbAuth(em,f.get('senha'),false)){sessionStorage.setItem('florea_admin','1');admin()}else flash('amsg','E-mail ou senha incorretos.',1)};return}
+ const orders=store.get('orders',[]),msgs=store.get('msgs',[]),off=store.get('off',[]);
+ $('#admin').innerHTML=`<div class="shead"><div class="eyebrow">Área da proprietária</div><h2>Encomendas e mensagens</h2></div>
+ <div class="panel wide"><h3 style="font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:500">Encomendas (${orders.length})</h3>
+ ${orders.length?`<table><tr><th>Cliente</th><th>Arranjo</th><th>Entrega</th><th>Pagamento</th><th>Estado</th></tr>
+ ${orders.map((o,i)=>`<tr><td>${o.email}<br>Recebe: ${o.recebe}</td><td>${o.produto}<br>${money(o.total)}${o.cartao?'<br>Cartão: '+o.cartao:''}</td>
+ <td>${o.data}<br>${o.endereco}</td><td>${o.pagamento}<br>${o.numero}</td>
+ <td><select onchange="setState(${i},this.value)">${['Recebida — a confirmar pagamento','Paga — a preparar','A caminho','Entregue','Cancelada'].map(s=>`<option ${s===o.estado?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join('')}</table>`:'<p>Sem encomendas ainda.</p>'}
+ <h3 style="font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:500;margin:30px 0 10px">Mensagens (${msgs.length})</h3>
+ ${msgs.length?`<table><tr><th>De</th><th>Assunto</th><th>Mensagem</th></tr>${msgs.map(m=>`<tr><td>${m.nome}<br>${m.email}</td><td>${m.assunto}</td><td>${m.texto}</td></tr>`).join('')}</table>`:'<p>Sem mensagens ainda.</p>'}
+ <h3 style="font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:500;margin:30px 0 10px">Disponibilidade de hoje</h3>
+ <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px">
+ ${P.map(p=>`<label style="display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0;font-size:13.5px">
+ <input type="checkbox" style="width:auto" ${off.includes(p.id)?'':'checked'} onchange="toggleOff('${p.id}',this.checked)"> ${p.n}</label>`).join('')}</div>
+ <div id="sbAdmin"></div><p style="margin-top:26px"><button class="btn ghost" onclick="sessionStorage.removeItem('florea_admin');admin()">Sair</button></p></div>`;show('admin');sbAdminDados().then(d=>{const el=document.getElementById('sbAdmin');if(!el)return;el.innerHTML=d?('<h3 style="font-family:\'Cormorant Garamond\',serif;font-size:23px;font-weight:500;margin:30px 0 10px">Base de dados (Supabase)</h3><p>'+d.orders.length+' encomendas · '+d.chat.length+' mensagens no servidor.</p>'+d.orders.map(o=>'<p><b>'+o.order_number+'</b> '+o.customer_name+' — '+money(o.total)+' — '+o.status+'</p>').join('')):'<p style="margin-top:14px">Base de dados: sem acesso de leitura ainda (RLS).</p>'})}
+function setState(i,v){const o=store.get('orders',[]);o[i].estado=v;store.set('orders',o)}
+function toggleOff(id,on){let off=store.get('off',[]);off=on?off.filter(x=>x!==id):[...new Set([...off,id])];store.set('off',off);renderGrid()}
+$('#cform').onsubmit=e=>{e.preventDefault();if(!user){pending='chat';location.hash='conta';setTimeout(()=>flash('accmsg','Entre ou crie conta para falar connosco.'),50);return}const f=new FormData(e.target),m=store.get('msgs',[]);
+ m.push({nome:f.get('nome'),email:f.get('email'),assunto:f.get('assunto'),texto:f.get('texto')});store.set('msgs',m);sbMsg(f.get('nome'),f.get('email'),'['+f.get('assunto')+'] '+f.get('texto'))
+ e.target.reset();flash('cmsg','Mensagem enviada. Respondemos no horário da loja.')};
+const LEGAL={privacidade:['Privacidade','Guardamos apenas os dados necessários para a sua conta e encomendas: nome, e-mail, endereço de entrega e mensagens. Não vendemos dados a terceiros. Pode pedir a eliminação da conta pelo formulário de contacto.'],
+termos:['Termos','As flores são naturais e podem variar em cor e abertura. Encomendas até às 14h são entregues no mesmo dia em Maputo e Matola, conforme disponibilidade. Cancelamentos são aceites até ao início da preparação do arranjo. O pagamento é feito por M-Pesa ou e-Mola após a confirmação da encomenda.']};
+function route(){const h=location.hash.replace('#','')||'inicio';
+ if(h.startsWith('produto/'))return detail(h.split('/')[1]);
+ if(h.startsWith('encomenda/'))return checkout(h.split('/')[1]);
+ if(h==='conta')return account(); if(h==='admin')return admin();
+ if(h==='contacto'){if(!user){pending='chat';location.hash='conta';setTimeout(()=>flash('accmsg','Entre ou crie conta para falar connosco.'),50);return}return show('contacto')}
+ if(LEGAL[h]){$('#legal').innerHTML=`<div class="eyebrow">FLORÉA</div><h2>${LEGAL[h][0]}</h2><p>${LEGAL[h][1]}</p>`;return show('legal')}
+ show('home');const el=document.getElementById(h);if(el&&h!=='inicio')setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),60)}
+let io;function observe(){io=io||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+ document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el))}
+window.addEventListener('hashchange',route);
+renderFilters();renderGrid();accLabel();route();observe();
+/* vídeos: arranque imediato com poster, loop contínuo, pausa fora do ecrã */
+document.querySelectorAll('video').forEach(v=>{
+ const on=()=>{v.classList.add('playing');v.closest('.ph')?.classList.add('video-on')};
+ v.addEventListener('playing',on); v.play?.().catch(()=>{});
+ new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){v.play?.().catch(()=>{})}else{v.pause()}}),{threshold:.15}).observe(v);
+});
+addEventListener('scroll',()=>document.querySelector('header').classList.toggle('scrolled',scrollY>24),{passive:true});
+
+
+/* pétalas de rosa a cair à medida que se arrasta a tela */
+(function(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const cv=document.createElement('canvas');cv.id='petalas';cv.setAttribute('aria-hidden','true');
+ document.body.appendChild(cv);const ctx=cv.getContext('2d');
+ let W,H,DPR=Math.min(devicePixelRatio||1,2);
+ const size=()=>{W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0)};
+ size();addEventListener('resize',size);
+ const CORES=[['#f6c9d4','#e58aa5'],['#f9dde3','#eba9bc'],['#e88ca6','#c65d7e'],['#fbeef0','#f0c3cf'],['#d96b8a','#a83e5f']];
+ const petals=[];const MAX=90;
+ function spawn(n,boost){
+  for(let i=0;i<n&&petals.length<MAX;i++){
+   petals.push({x:Math.random()*W,y:-30-Math.random()*H*.35,s:7+Math.random()*11,
+    vy:.7+Math.random()*1.3+(boost||0),vx:(Math.random()-.5)*.7,
+    rot:Math.random()*Math.PI*2,vr:(Math.random()-.5)*.045,
+    sway:Math.random()*Math.PI*2,sw:.012+Math.random()*.02,
+    flip:Math.random()*Math.PI*2,vf:.02+Math.random()*.035,
+    c:CORES[Math.random()*CORES.length|0],a:.55+Math.random()*.4});
+  }
+ }
+ function draw(p){
+  const sq=Math.abs(Math.cos(p.flip))*.75+.25;
+  ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.scale(sq,1);ctx.globalAlpha=p.a;
+  const g=ctx.createLinearGradient(0,-p.s,0,p.s);g.addColorStop(0,p.c[0]);g.addColorStop(1,p.c[1]);
+  ctx.fillStyle=g;ctx.beginPath();
+  ctx.moveTo(0,-p.s);
+  ctx.bezierCurveTo(p.s*.95,-p.s*.55,p.s*.8,p.s*.65,0,p.s);
+  ctx.bezierCurveTo(-p.s*.8,p.s*.65,-p.s*.95,-p.s*.55,0,-p.s);
+  ctx.fill();
+  ctx.globalAlpha=p.a*.35;ctx.strokeStyle='#fff';ctx.lineWidth=.7;ctx.beginPath();
+  ctx.moveTo(0,-p.s*.8);ctx.quadraticCurveTo(p.s*.12,0,0,p.s*.85);ctx.stroke();
+  ctx.restore();
+ }
+ let lastY=scrollY,acc=0,lastT=performance.now();
+ addEventListener('scroll',()=>{
+  const dy=Math.abs(scrollY-lastY);lastY=scrollY;acc+=dy;
+  const n=Math.min(14,Math.floor(acc/55));
+  if(n>0){spawn(n,Math.min(1.6,dy/260));acc-=n*55}
+ },{passive:true});
+ let touchY=null;
+ addEventListener('touchstart',e=>{touchY=e.touches[0].clientY},{passive:true});
+ addEventListener('touchmove',e=>{
+  if(touchY==null)return;const y=e.touches[0].clientY,dy=Math.abs(y-touchY);touchY=y;
+  if(dy>26)spawn(Math.min(5,1+dy/40|0),.5);
+ },{passive:true});
+ spawn(10,.2);
+ (function loop(t){
+  requestAnimationFrame(loop);
+  const dt=Math.min(32,t-lastT)/16.7;lastT=t;
+  ctx.clearRect(0,0,W,H);
+  if(Math.random()<.012&&petals.length<26)spawn(1,0);
+  for(let i=petals.length-1;i>=0;i--){const p=petals[i];
+   p.sway+=p.sw*dt;p.flip+=p.vf*dt;p.rot+=p.vr*dt;
+   p.x+=(p.vx+Math.sin(p.sway)*1.15)*dt;p.y+=p.vy*dt;
+   if(p.y>H+40||p.x<-50||p.x>W+50){petals.splice(i,1);continue}
+   draw(p);
+  }
+ })(lastT);
+})();
+</script>
+<!-- chat-sem-tapar: chat só após conta; painel não esconde botões do site -->
+<style id="chat-sem-tapar-css">
+.modal.chat-mode,.overlay.chat-mode,#ov.chat-mode{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;pointer-events:none!important;align-items:flex-end!important;padding:0 10px 10px!important}
+.modal.chat-mode>.sheet,.overlay.chat-mode>.sheet,#ov.chat-mode>.sheet{pointer-events:auto!important;max-height:min(68svh,620px)!important;width:min(620px,100%)!important}
+.sheet.chat-mode{max-height:min(68svh,620px)!important}
+.sheet.chat-mode.on{top:auto!important;bottom:10px!important;left:50%!important;right:auto!important;transform:translate(-50%,0)!important;width:min(620px,calc(100vw - 20px))!important}
+#scrim.chat-mode,.scrim.chat-mode{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;pointer-events:none!important;opacity:0!important}
+</style>
+<script id="chat-sem-tapar-js">
+(function(){
+ var SEL='#chatlog,#chatBox,#chatHist,#chatTxtNav,#chatTexto,#chatForm,#msText';
+ function vis(el){return !!(el&&el.getClientRects().length&&getComputedStyle(el).visibility!=='hidden')}
+ function sync(){
+  var found=null;
+  document.querySelectorAll(SEL).forEach(function(el){
+   if(found||!vis(el))return;
+   var box=el.closest('.modal,.overlay,#ov')||el.closest('.sheet,#sheet,#contactSheet');
+   if(!box)return;
+   if(box.classList.contains('sheet')&&!box.classList.contains('on')&&box.id==='contactSheet')return;
+   found=box;
+  });
+  document.querySelectorAll('.chat-mode').forEach(function(el){if(el!==found&&el.id!=='scrim')el.classList.remove('chat-mode')});
+  var scrim=document.getElementById('scrim');
+  if(found){if(!found.classList.contains('chat-mode'))found.classList.add('chat-mode');if(scrim&&!scrim.classList.contains('chat-mode'))scrim.classList.add('chat-mode');if(document.body.style.overflow)document.body.style.overflow='';}
+  else if(scrim&&scrim.classList.contains('chat-mode'))scrim.classList.remove('chat-mode');
+ }
+ new MutationObserver(sync).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['class','style']});
+ document.addEventListener('click',function(){setTimeout(sync,60);setTimeout(sync,450)},true);
+ sync();
+})();
+</script>
+</body></html>
