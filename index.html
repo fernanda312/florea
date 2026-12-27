@@ -200,7 +200,7 @@ h1,h2{animation:titleIn .8s cubic-bezier(.16,1,.3,1) both}
 <div><b>2</b><p>Entre na sua conta e confirme a encomenda.</p></div>
 <div><b>3</b><p>Entregamos com o seu cartão de mensagem.</p></div></div></section>
 
-<section id="sobre"><div class="info reveal"><div class="ph"><img class="pan" src="img/sobre.webp" alt="Florista a trabalhar na loja" loading="lazy"></div>
+<section id="sobre"><div class="info reveal"><div class="ph"><img class="pan" src="img/sobre.webp" alt="Florista a trabalhar na loja" loading="eager"></div>
 <div><div class="eyebrow">Sobre</div><h2>Uma florista de bairro, com trabalho de estúdio</h2>
 <p>Somos uma equipa pequena de floristas. Compramos flores frescas várias vezes por semana, montamos tudo à mão e entregamos nós mesmos, para o arranjo chegar como saiu da loja.</p>
 <p style="margin-top:12px">Também fazemos assinaturas semanais para casas, escritórios, hotéis e restaurantes.</p>
@@ -293,7 +293,7 @@ function setFilter(c){filter=c;renderFilters();renderGrid()}
 function renderGrid(){const off=store.get('off',[]);
  $('#grid').innerHTML=P.filter(p=>filter==='Todos'||p.c===filter).map((p,i)=>`
  <article class="card" style="animation-delay:${i*60}ms" onclick="location.hash='produto/${p.id}'">
- <div class="ph"><img src="img/${p.img}.webp" alt="${p.n}" loading="lazy"></div>
+ <div class="ph"><img src="img/${p.img}.webp" alt="${p.n}" loading="eager"></div>
  <div class="cat" style="margin-top:12px">${p.c}</div><h3>${p.n}</h3>
  <p>${off.includes(p.id)?'Esgotado hoje':money(p.p)}</p></article>`).join('')||'<p>Sem arranjos nesta categoria hoje.</p>'}
 $('#occasions').innerHTML=OCC.map((o,i)=>`<div class="svc reveal"><div class="n">0${i+1}</div><h3>${o[0]}</h3><p>${o[1]}</p>
